@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LORA — a little piece of me</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff9fa;
+  color: #665b5c;
+  font-family: 'DM Sans', sans-serif;
+}
+
+header {
+  height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 7%;
+  border-bottom: 1px solid #f1e7e8;
+}
+
+.menu, .bag {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #76686a;
+  text-decoration: none;
+}
+
+.logo {
+  font-family: 'Allura', cursive;
+  font-size: 65px;
+  line-height: 1;
+  color: #92777d;
+  text-decoration: none;
+}
+
+.tagline {
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 5px;
+  color: #a38e91;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 15px 35px;
+}
+
+.hero h1 {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 3px;
+}
+
+.hero p {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #a38e91;
+}
+
+.shop-link {
+  display: inline-block;
+  margin-top: 22px;
+  color: #806b70;
+  text-decoration: none;
+  border-bottom: 1px solid #bca6aa;
+  padding-bottom: 5px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.collection {
+  padding: 15px 4% 65px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 9px;
+}
+
+.product-photo {
+  aspect-ratio: 3 / 4;
+  background: #f5edef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b49da2;
+  font-family: 'Allura', cursive;
+  font-size: 26px;
+}
+
+.product-name {
+  font-size: 11px;
+  margin-top: 9px;
+  letter-spacing: .5px;
+}
+
+.product-price {
+  font-size: 11px;
+  margin-top: 4px;
+  color: #a18d90;
+}
+
+footer {
+  border-top: 1px solid #f1e7e8;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.footer-logo {
+  font-family: 'Allura', cursive;
+  font-size: 42px;
+  color: #92777d;
+}
+
+footer p {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #a38e91;
+  margin-top: 5px;
+}
+
+@media (min-width: 700px) {
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="menu" href="#collection">SHOP</a>
+  <div>
+    <a class="logo" href="#">LORA</a>
+    <div class="tagline">A LITTLE PIECE OF ME</div>
+  </div>
+  <a class="bag" href="#collection">BAG ♡</a>
+</header>
+
+<section class="hero">
+  <h1>DENIM, BUT MAKE IT YOURS.</h1>
+  <p>A little collection by LORA</p>
+  <a class="shop-link" href="#collection">DISCOVER THE COLLECTION</a>
+</section>
+
+<section class="collection" id="collection">
+  <h2 class="section-title">THE JEANS COLLECTION</h2>
+
+  <div class="products">
+    <div>
+      <div class="product-photo">your photo</div>
+      <p class="product-name">Your first piece</p>
+      <p class="product-price">Coming soon</p>
+    </div>
+
+    <div>
+      <div class="product-photo">your photo</div>
+      <p class="product-name">Your next favourite</p>
+      <p class="product-price">Coming soon</p>
+    </div>
+
+    <div>
+      <div class="product-photo">your photo</div>
+      <p class="product-name">A little LORA piece</p>
+      <p class="product-price">Coming soon</p>
+    </div>
+
+    <div>
+      <div class="product-photo">your photo</div>
+      <p class="product-name">More to come</p>
+      <p class="product-price">Coming soon</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">LORA</div>
+  <p>A LITTLE PIECE OF ME ♡</p>
+</footer>
+
+</body>
+</html>
